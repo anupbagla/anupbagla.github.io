@@ -33,5 +33,7 @@ document.addEventListener('click',function(e){
   if(clean==='projects.html')gtag('event','projects_link_click');
   if(clean==='dialogue.html')gtag('event','dialogue_link_click');
   if(clean.indexOf('mailto:')===0)gtag('event','contact_intent');
+  if(a.id==='newsletter-first-edition')gtag('event','newsletter_first_edition_click',{page_language:'en',link_url:a.href,link_id:a.id});
+  if(a.id==='newsletter-series')gtag('event','newsletter_series_click',{page_language:'en',link_url:a.href,link_id:a.id});
 });
 </script></body></html>
