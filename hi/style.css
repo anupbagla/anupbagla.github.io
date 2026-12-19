@@ -101,3 +101,6 @@ section{padding:var(--site-section-padding) 0}
 .video-caption strong{color:var(--ink)}
 @media(max-width:900px){.wrap{padding:38px 18px}.gallery-media img{height:auto;max-height:340px;object-fit:contain}.gallery-heading{margin-top:36px}}
 @media(max-width:420px){.wrap{padding-left:15px;padding-right:15px}.card{padding:18px}}
+
+/* Small, discreet support link in the homepage navigation */
+.support-nav{margin:0;padding:7px 13px;font-size:.82rem;white-space:nowrap}

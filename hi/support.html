@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>इस यात्रा में सहयोग | अनुप बगला</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+<nav><div class="navin"><div class="brand">ANUP BAGLA</div><div class="navlinks"><a href="index.html">मुखपृष्ठ</a><a href="journey.html">मेरी यात्रा</a><a href="research.html">अनुसंधान</a><a href="projects.html">परियोजनाएँ</a><a class="btn alt support-nav" href="support.html">♡ इस यात्रा में सहयोग दें</a><a class="lang-switch" href="../support.html">English</a></div></div></nav>
+<section><div class="wrap"><h1>इस यात्रा में सहयोग दें</h1><p class="lead">अंदर से मानव क्षमता का जागरण</p><div class="card">
+<p>यदि आपको इस कार्य में अर्थ दिखाई देता है और आप इसकी निरंतरता में सहयोग देना चाहते हैं, तो आप अपनी प्रेरणा, रुचि और अंतःप्रेरणा के अनुसार किसी भी रूप में योगदान दे सकते हैं—स्वैच्छिक आर्थिक योगदान, अपना समय, कौशल, ज्ञान, संसाधन, सहयोग या किसी अन्य सार्थक तरीके से।</p>
+<h2>सहभागी का परिचय</h2>
+<form id="interest">
+<label>नाम *<input name="name" required></label>
+<label>ईमेल *<input name="email" type="email" required></label>
+<label>स्थान<input name="location" placeholder="शहर, देश"></label>
+<label>संक्षिप्त परिचय, रुचियाँ या कौशल<textarea name="profile" rows="3"></textarea></label>
+<label>आप किस प्रकार सहभागी होना चाहेंगे?<textarea name="participation" rows="3"></textarea></label>
+<button class="btn" type="submit">ईमेल द्वारा परिचय भेजें</button>
+<p class="small" id="status" aria-live="polite">आगे बढ़ने पर आपका ईमेल ऐप खुलेगा; वेबसाइट यह जानकारी संग्रहित नहीं करती।</p>
+</form></div><a class="btn alt" href="index.html">मुखपृष्ठ पर लौटें</a></div></section>
+<footer>© 2026 अनुप बगला<br><a href="mailto:anup.bagla@definedvalues.org">anup.bagla@definedvalues.org</a></footer>
+<style>.wrap{max-width:900px}form label{display:block;margin:14px 0}input,textarea{display:block;width:100%;padding:10px;border:1px solid #cbd8d0;border-radius:8px;font:inherit}textarea{resize:vertical}button{cursor:pointer}</style>
+<script>document.getElementById('interest').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(e.target);const rows=['नाम: '+f.get('name'),'ईमेल: '+f.get('email'),'स्थान: '+f.get('location'),'परिचय, रुचियाँ या कौशल: '+f.get('profile'),'सहभागिता: '+f.get('participation')];document.getElementById('status').textContent='आपका ईमेल ऐप खुलेगा। कृपया विवरण जाँचकर Send दबाएँ।';location.href='mailto:anup.bagla@definedvalues.org?subject='+encodeURIComponent('इस यात्रा में सहयोग — सहभागी परिचय')+'&body='+encodeURIComponent(rows.join('\n\n'));});</script>
+</body></html>
